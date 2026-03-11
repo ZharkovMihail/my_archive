@@ -9,9 +9,13 @@ export default function HeaderSection() {
         {/* Logo */}
         <div className="flex items-center">
           <div className="w-10 h-10 bg-[#1e1e2e] rounded-lg flex items-center justify-center">
-            <span className="text-white font-bold text-lg">Л</span>
+            <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="18" height="2" rx="1" fill="white"/>
+              <rect y="6" width="18" height="2" rx="1" fill="white"/>
+              <rect y="12" width="18" height="2" rx="1" fill="white"/>
+            </svg>
           </div>
-          <span className="ml-3 font-semibold text-[#1e1e2e]">Лина</span>
+          <span className="ml-3 font-semibold text-[#1e1e2e]">Свой Архив</span>
         </div>
 
         {/* Navigation - Desktop */}

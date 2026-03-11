@@ -1,123 +1,115 @@
-// Decorative archive document rows illustration
-const ArchiveIllustration = () => (
-  <svg width="100%" height="432" viewBox="0 0 408 432" fill="none" xmlns="http://www.w3.org/2000/svg">
-    {[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17].map(i => (
-      <g key={i} transform={`translate(0, ${i * 24})`}>
-        <rect x="0" y="4" width="24" height="8" rx="2" fill="#1e1e2e" opacity="0.3"/>
-        <rect x="32" y="6" width={60 + (i % 5) * 20} height="4" rx="2" fill="#1e1e2e" opacity="0.15"/>
-        <rect x={100 + (i % 5) * 20} y="6" width={40 + (i % 3) * 15} height="4" rx="2" fill="#1e1e2e" opacity="0.1"/>
-        <rect x="260" y="6" width="50" height="4" rx="2" fill="#2d5be3" opacity="0.2"/>
-        <rect x="320" y="6" width="32" height="4" rx="2" fill="#1e1e2e" opacity="0.1"/>
-      </g>
-    ))}
+// System architecture diagram illustration
+const SystemDiagram = () => (
+  <svg width="100%" height="320" viewBox="0 0 380 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+    {/* Background dot grid */}
+    {Array.from({ length: 7 }).map((_, row) =>
+      Array.from({ length: 9 }).map((_, col) => (
+        <circle key={`${row}-${col}`} cx={20 + col * 42} cy={20 + row * 44} r="1.5" fill="rgba(30,30,46,0.07)" />
+      ))
+    )}
+
+    {/* Outer cabinet rectangle */}
+    <rect x="80" y="70" width="180" height="130" rx="5" fill="white" stroke="rgba(30,30,46,0.18)" strokeWidth="1.5" />
+
+    {/* Inner folder rectangle */}
+    <rect x="104" y="94" width="132" height="82" rx="4" fill="rgba(30,30,46,0.03)" stroke="rgba(30,30,46,0.14)" strokeWidth="1" />
+
+    {/* Right-side connection lines */}
+    <line x1="260" y1="108" x2="330" y2="88" stroke="rgba(30,30,46,0.14)" strokeWidth="1" />
+    <line x1="260" y1="135" x2="330" y2="135" stroke="rgba(30,30,46,0.14)" strokeWidth="1" />
+    <line x1="260" y1="162" x2="330" y2="182" stroke="rgba(30,30,46,0.14)" strokeWidth="1" />
+
+    {/* Right dots with mini lines */}
+    <circle cx="330" cy="88" r="4" fill="rgba(30,30,46,0.18)" />
+    <rect x="338" y="85.5" width="30" height="5" rx="2.5" fill="rgba(30,30,46,0.12)" />
+
+    <circle cx="330" cy="135" r="4" fill="rgba(45,91,227,0.5)" />
+    <rect x="338" y="132.5" width="22" height="5" rx="2.5" fill="rgba(45,91,227,0.3)" />
+
+    <circle cx="330" cy="182" r="4" fill="rgba(30,30,46,0.18)" />
+    <rect x="338" y="179.5" width="26" height="5" rx="2.5" fill="rgba(30,30,46,0.12)" />
+
+    {/* Left-side connection lines */}
+    <line x1="80" y1="108" x2="20" y2="90" stroke="rgba(30,30,46,0.1)" strokeWidth="1" />
+    <line x1="80" y1="135" x2="20" y2="135" stroke="rgba(30,30,46,0.1)" strokeWidth="1" />
+
+    <circle cx="20" cy="90" r="3.5" fill="rgba(30,30,46,0.12)" />
+    <circle cx="20" cy="135" r="3.5" fill="rgba(30,30,46,0.12)" />
+
+    {/* Bottom connection lines */}
+    <line x1="150" y1="200" x2="120" y2="255" stroke="rgba(30,30,46,0.1)" strokeWidth="1" />
+    <line x1="210" y1="200" x2="240" y2="255" stroke="rgba(30,30,46,0.1)" strokeWidth="1" />
+
+    <circle cx="120" cy="255" r="4" fill="rgba(30,30,46,0.12)" />
+    <circle cx="240" cy="255" r="4" fill="rgba(45,91,227,0.3)" />
   </svg>
 );
 
 export default function HeroSection() {
   return (
-    <div className="bg-[#faf9f7] relative w-full h-[961px]" data-name="De" data-node-id="1:2294">
-      <div className="absolute h-[960.758px] left-0 top-0 w-[1056px]" data-name="Container" data-node-id="1:2295" style={{ backgroundImage: "linear-gradient(180deg, rgba(30, 30, 46, 0.04) 0.10408%, rgba(0, 0, 0, 0) 0.10408%), linear-gradient(90deg, rgba(30, 30, 46, 0.04) 0%, rgba(0, 0, 0, 0) 0%)" }} />
-      <div className="absolute h-[888.758px] left-0 top-[72px] w-[1056px]" data-name="Container" data-node-id="1:2296">
-        <div className="absolute h-[729px] left-[32px] top-[80px] w-[456px]" data-name="Container" data-node-id="1:2297">
-          <div className="absolute bg-[rgba(45,91,227,0.08)] border border-[rgba(45,91,227,0.2)] border-solid h-[33.5px] left-0 rounded-[100px] top-0 w-[301.086px]" data-name="Container" data-node-id="1:2298">
-            <div className="absolute bg-[#2d5be3] left-[16px] rounded-[3px] size-[6px] top-[12.75px]" data-name="Container" data-node-id="1:2299" />
-            <div className="absolute h-[19.5px] left-[30px] top-[6px] w-[253.086px]" data-name="Text" data-node-id="1:2300">
-              <p className="absolute font-['Inter',sans-serif] font-medium leading-[19.5px] left-0 not-italic text-[#2d5be3] text-[13px] top-px tracking-[0.26px] whitespace-nowrap" data-node-id="1:2301">
-                Профессиональный архивный сервис
-              </p>
-            </div>
+    <section className="bg-[#faf9f7] w-full py-20 px-8">
+      <div className="flex items-center gap-16">
+        {/* Left side */}
+        <div className="flex-1">
+          {/* Top badge */}
+          <div className="inline-flex items-center gap-2 bg-[rgba(45,91,227,0.08)] border border-[rgba(45,91,227,0.2)] rounded-full px-4 py-2 mb-8">
+            <div className="w-1.5 h-1.5 bg-[#2d5be3] rounded-full flex-shrink-0" />
+            <span className="text-[#2d5be3] text-[13px] font-medium tracking-[0.26px]">
+              Профессиональный архивный сервис
+            </span>
           </div>
-          <div className="absolute h-[221.688px] left-0 top-[65.5px] w-[456px]" data-name="Heading 1" data-node-id="1:2302">
-            <p className="absolute font-['Playfair_Display',serif] font-semibold leading-[0] left-0 text-[#1e1e2e] text-[0px] text-[48.195px] top-[-0.5px] tracking-[-0.9639px] w-[407px]" data-node-id="1:2303">
-              <span className="leading-[55.424px]">{`Внедряем корпоративный архив `}</span>
-              <span className="font-['Playfair_Display',serif] italic leading-[55.424px] text-[#2d5be3]">под ключ</span>
-              <span className="leading-[55.424px]">{` за 12 месяцев`}</span>
-            </p>
+
+          {/* Heading */}
+          <h1 className="font-['Playfair_Display',serif] text-[48px] font-semibold text-[#1e1e2e] leading-[1.15] tracking-[-0.02em] mb-6 max-w-[440px]">
+            Внедряем корпоративный архив{' '}
+            <span className="text-[#2d5be3] italic">под ключ</span>{' '}
+            за 12 месяцев
+          </h1>
+
+          {/* Subtitle */}
+          <p className="text-[#1e1e2e] text-[18px] opacity-65 mb-10 leading-relaxed max-w-[442px]">
+            Приводим в порядок документы, выстраиваем номенклатуру и систему хранения. Соответствие законодательству с первого дня.
+          </p>
+
+          {/* Buttons */}
+          <div className="flex flex-col gap-4 mb-12">
+            <a
+              href="#contact"
+              className="inline-flex items-center justify-center bg-[#2d5be3] hover:bg-[#2249c1] text-white font-medium px-8 py-3.5 rounded-lg transition text-[15px] w-fit"
+            >
+              Получить коммерческое предложение
+            </a>
+            <a
+              href="#process"
+              className="inline-flex items-center border-[1.5px] border-[rgba(30,30,46,0.2)] text-[#1e1e2e] px-8 py-3.5 rounded-lg hover:border-[rgba(30,30,46,0.4)] transition text-[15px] w-fit"
+            >
+              Как это работает →
+            </a>
           </div>
-          <div className="absolute h-[91.781px] left-0 opacity-65 top-[311.19px] w-[456px]" data-name="Paragraph" data-node-id="1:2304">
-            <p className="absolute font-['Inter',sans-serif] font-normal leading-[30.6px] left-0 not-italic text-[#1e1e2e] text-[18px] top-0 w-[442px]" data-node-id="1:2305">
-              Приводим в порядок документы, выстраиваем номенклатуру и систему хранения. Соответствие законодательству с первого дня.
-            </p>
-          </div>
-          <div className="absolute h-[120px] left-0 top-[545.97px] w-[456px]" data-name="Container" data-node-id="1:2306">
-            <div className="absolute bg-[#2d5be3] h-[50.5px] left-0 rounded-[8px] top-0 w-[355.461px]" data-name="Link" data-node-id="1:2307">
-              <p className="absolute font-['Inter',sans-serif] font-medium leading-[22.5px] left-[32px] not-italic text-[15px] text-white top-[13px] whitespace-nowrap" data-node-id="1:2308">
-                Получить коммерческое предложение
-              </p>
-            </div>
-            <div className="absolute border-[1.5px] border-[rgba(30,30,46,0.2)] border-solid h-[53.5px] left-0 rounded-[8px] top-[66.5px] w-[212.391px]" data-name="Link" data-node-id="1:2309">
-              <p className="absolute font-['Inter',sans-serif] font-normal leading-[22.5px] left-[32px] not-italic text-[#1e1e2e] text-[15px] top-[13px] whitespace-nowrap" data-node-id="1:2310">
-                Как это работает →
-              </p>
-            </div>
-          </div>
-          <div className="absolute border-[rgba(30,30,46,0.1)] border-solid border-t content-stretch flex gap-[40px] h-[109.789px] items-start left-0 pt-[21px] top-[417.97px] w-[456px]" data-name="Container" data-node-id="1:2311">
-            <div className="h-[68.789px] relative shrink-0 w-[100px]" data-name="Container" data-node-id="1:2312">
-              <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[4px] items-start relative size-full">
-                <div className="h-[31.195px] relative shrink-0 w-full" data-name="Container" data-node-id="1:2313">
-                  <p className="absolute font-['Playfair_Display',serif] font-semibold leading-[31.2px] left-0 text-[#1e1e2e] text-[26px] top-0 whitespace-nowrap" data-node-id="1:2314">
-                    12 лет
-                  </p>
-                </div>
-                <div className="h-[33.594px] opacity-50 relative shrink-0 w-full" data-name="Container" data-node-id="1:2315">
-                  <p className="absolute font-['Inter',sans-serif] font-normal leading-[16.8px] left-0 not-italic text-[#1e1e2e] text-[12px] top-0 w-[93px]" data-node-id="1:2316">
-                    на рынке архивных услуг
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="h-[68.789px] relative shrink-0 w-[100px]" data-name="Container" data-node-id="1:2317">
-              <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[4px] items-start relative size-full">
-                <div className="h-[31.195px] relative shrink-0 w-full" data-name="Container" data-node-id="1:2318">
-                  <p className="absolute font-['Playfair_Display',serif] font-semibold leading-[31.2px] left-0 text-[#1e1e2e] text-[26px] top-0 whitespace-nowrap" data-node-id="1:2319">
-                    500+
-                  </p>
-                </div>
-                <div className="h-[33.594px] opacity-50 relative shrink-0 w-full" data-name="Container" data-node-id="1:2320">
-                  <p className="absolute font-['Inter',sans-serif] font-normal leading-[16.8px] left-0 not-italic text-[#1e1e2e] text-[12px] top-0 w-[64px]" data-node-id="1:2321">
-                    компаний-клиентов
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="h-[68.789px] relative shrink-0 w-[100px]" data-name="Container" data-node-id="1:2322">
-              <div className="bg-clip-padding border-0 border-[transparent] border-solid content-stretch flex flex-col gap-[4px] items-start relative size-full">
-                <div className="h-[31.195px] relative shrink-0 w-full" data-name="Container" data-node-id="1:2323">
-                  <p className="absolute font-['Playfair_Display',serif] font-semibold leading-[31.2px] left-0 text-[#1e1e2e] text-[26px] top-0 whitespace-nowrap" data-node-id="1:2324">
-                    100%
-                  </p>
-                </div>
-                <div className="h-[34px] opacity-50 relative shrink-0 w-full" data-name="Container" data-node-id="1:2325">
-                  <p className="absolute font-['Inter',sans-serif] font-normal leading-[16.8px] left-0 not-italic text-[#1e1e2e] text-[12px] top-0 w-[80px]" data-node-id="1:2326">
-                    соответсвие требованиям
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+
         </div>
-        <div className="absolute h-[480px] left-[568px] top-[204.38px] w-[456px]" data-name="Container" data-node-id="1:2327">
-          <div className="absolute bg-[rgba(255,255,255,0.4)] border border-[rgba(30,30,46,0.08)] border-solid h-[480px] left-0 rounded-[16px] top-0 w-[456px]" data-name="Container" data-node-id="1:2328" />
-          <div className="absolute content-stretch flex flex-col h-[480px] items-start left-0 pt-[24px] px-[24px] top-0 w-[456px]" data-name="Container" data-node-id="1:2329">
-            <div className="h-[432px] opacity-[0.18] overflow-clip relative shrink-0 w-full" data-name="We" data-node-id="1:2330">
-              <ArchiveIllustration />
+
+        {/* Right side — diagram card */}
+        <div className="flex-1 max-w-[456px]">
+          <div className="bg-white/40 border border-[rgba(30,30,46,0.08)] rounded-2xl p-6 relative">
+            {/* Label */}
+            <div className="inline-flex items-center bg-[rgba(45,91,227,0.08)] border border-[rgba(45,91,227,0.15)] rounded-full px-3 py-1.5 mb-2">
+              <span className="text-xs text-[#2d5be3] font-medium">Архивная система · 2025</span>
             </div>
-            <div className="absolute h-[43.5px] left-[138.195px] top-[404.5px] w-[285.805px]" data-name="Container" data-node-id="1:2522">
-              <div className="absolute bg-[#10c442] left-[20px] rounded-[2px] size-[8px] top-[17.75px]" data-name="Container" data-node-id="1:2523" />
-              <div className="absolute h-[19.5px] left-[38px] top-[12px] w-[227.805px]" data-name="Text" data-node-id="1:2524">
-                <p className="absolute font-['Inter',sans-serif] font-normal leading-[19.5px] left-0 not-italic text-[#1e1e2e] text-[13px] top-px whitespace-nowrap" data-node-id="1:2525">
-                  Архив работает в штатном режиме
-                </p>
-              </div>
-            </div>
-            <div className="absolute h-[46px] left-[32px] top-[32px] w-[184.031px]" data-name="Container" data-node-id="1:2526">
-              <p className="absolute font-['Inter',sans-serif] font-normal leading-[18px] left-[17px] not-italic text-[#1e1e2e] text-[12px] top-[14px] whitespace-nowrap" data-node-id="1:2527">
-                Архивная система · 2025
-              </p>
+
+            {/* Diagram */}
+            <SystemDiagram />
+
+            {/* Status badge */}
+            <div className="flex items-center gap-2 bg-[#1e1e2e] rounded-full px-5 py-3 w-fit ml-auto">
+              <div className="w-2 h-2 bg-[#10c442] rounded-full flex-shrink-0" />
+              <span className="text-white text-[13px] font-normal whitespace-nowrap">
+                Архив работает в штатном режиме
+              </span>
             </div>
           </div>
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -6,10 +6,14 @@ export default function FooterSection() {
           {/* Column 1: Company Info */}
           <div>
             <div className="mb-6">
-              <div className="w-12 h-12 bg-[#2d5be3] rounded-lg flex items-center justify-center mb-4">
-                <span className="text-white font-bold">Л</span>
+              <div className="w-12 h-12 bg-[#1e1e2e] border border-[rgba(255,255,255,0.15)] rounded-lg flex items-center justify-center mb-4">
+                <svg width="18" height="14" viewBox="0 0 18 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="18" height="2" rx="1" fill="white"/>
+                  <rect y="6" width="18" height="2" rx="1" fill="white"/>
+                  <rect y="12" width="18" height="2" rx="1" fill="white"/>
+                </svg>
               </div>
-              <h3 className="text-white font-semibold mb-2">Лина</h3>
+              <h3 className="text-white font-semibold mb-2">Свой Архив</h3>
             </div>
             <p className="text-white opacity-60 text-sm mb-6 leading-relaxed">
               Сервис для работы с документами в соответствии с требованиями архивного законодательства
@@ -80,7 +84,7 @@ export default function FooterSection() {
         {/* Footer Bottom */}
         <div className="border-t border-[rgba(255,255,255,0.1)] pt-8 flex items-center justify-between">
           <p className="text-white opacity-50 text-xs">
-            © 2024 Лина. Все права защищены.
+            © 2024 Свой Архив. Все права защищены.
           </p>
           <p className="text-white opacity-50 text-xs">
             Пн-пт: 9:00-18:00, Сб-вс: выходной
