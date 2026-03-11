@@ -26,7 +26,7 @@ const IconArrow = () => (
 
 export default function ServicesSection() {
   return (
-    <div className="bg-[#1e1e2e] relative w-full h-[1120px]" data-name="_e" data-node-id="1:2587">
+    <div id="services" className="bg-[#1e1e2e] relative w-full h-[1120px]" data-name="_e" data-node-id="1:2587">
       <div className="absolute h-[1446.953px] left-0 top-0 w-[1056px]" data-name="Container" data-node-id="1:2588" style={{ backgroundImage: "linear-gradient(180deg, rgba(255, 255, 255, 0.024) 0%, rgba(0, 0, 0, 0) 0%), linear-gradient(90deg, rgba(255, 255, 255, 0.024) 0%, rgba(0, 0, 0, 0) 0%)" }} />
       <div className="absolute border border-[rgba(45,91,227,0.15)] border-solid left-[656px] rounded-[300px] size-[600px] top-[-200px]" data-name="Container" data-node-id="1:2589" />
       <div className="absolute border border-[rgba(45,91,227,0.1)] border-solid left-[756px] rounded-[200px] size-[400px] top-[-100px]" data-name="Container" data-node-id="1:2590" />

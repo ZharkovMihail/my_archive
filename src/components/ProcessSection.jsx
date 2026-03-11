@@ -6,7 +6,7 @@ const IconDoc = () => (
 
 export default function ProcessSection() {
   return (
-    <div className="bg-[#faf9f7] content-stretch flex flex-col items-start pt-[120px] px-[32px] relative w-full" data-name="Le" data-node-id="1:2691">
+    <div id="process" className="bg-[#faf9f7] content-stretch flex flex-col items-start pt-[120px] px-[32px] relative w-full" data-name="Le" data-node-id="1:2691">
       <div className="content-stretch flex flex-col gap-[80px] h-[1442.07px] items-start relative shrink-0 w-full" data-name="Container" data-node-id="1:2692">
         <div className="content-stretch flex flex-col gap-[16px] h-[79px] items-start relative shrink-0 w-full" data-name="Container" data-node-id="1:2693">
           <div className="h-[18px] opacity-40 relative shrink-0 w-full" data-name="Text" data-node-id="1:2694">
